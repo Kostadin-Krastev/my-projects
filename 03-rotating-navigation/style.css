@@ -47,3 +47,19 @@ a {
   line-height: 1.6rem;
   color: #555;
 }
+
+/* ARTICLE STYLE */
+.article-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  margin: 0 auto;
+  padding: 1rem;
+  max-width: 100rem;
+}
+
+.article-container img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
